@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFAEB;
+    color:#4E2C13;
+    padding: 30px;
+}
+
+/* Títulos */
+h1 {
+    color: #b77d96;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #795565;
+    margin: 25px 0 15px;
+}
+
+h3 {
+    color: #b77d96;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* Linhas divisórias */
+hr {
+    border: none;
+    border-top: 1px solid #efdce4;
+    margin: 25px 0;
+}
+
+/* Formulários */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #d9b9c522;
+    max-width: 700px;
+    margin: 20px 0;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #795565;
+}
+
+input,
+textarea,
+select {
+    padding: 11px 13px;
+    border: 1px solid #e8c3d3;
+    border-radius: 8px;
+    background-color: #fffafd;
+    color: #59434d;
+    font-family: inherit;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #b77d96;
+    box-shadow: 0 0 5px #b77d9633;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Botões */
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 9px;
+    background-color: #b77d96;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px 3px;
+}
+
+button:hover {
+    background-color: #95627b;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Produtos e pedidos cadastrados */
+#listaProdutos > div,
+#listaPedidos > div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 13px;
+    margin: 15px 0;
+    box-shadow: 0 3px 12px #d9b9c522;
+    border-left: 4px solid #d9a9bd;
+}
+
+#listaProdutos h3,
+#listaPedidos h3 {
+    color: #b77d96;
+    font-size: 19px;
+}
+
+#listaPedidos h4 {
+    color: #795565;
+    margin-top: 15px;
+}
+
+/* Produtos selecionáveis */
+#listaProdutos .produto-checkbox {
+    accent-color: #b77d96;
+    margin-right: 8px;
+}
+
+.produto-quantidade {
+    width: 75px;
+    margin-left: 5px;
+}
+
+#valorTotal {
+    color: #95627b;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Mensagens */
+#mensagem {
+    color: #95627b;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+/* Links */
+a {
+    color: #b77d96;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    input,
+    select {
+        max-width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
